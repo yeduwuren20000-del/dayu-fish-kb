@@ -1,16 +1,16 @@
 # 大肥鱼配图知识库 · 体检报告
 
-> 生成时间：2026-12-17T00:47:21.622Z　｜　自动生成，请勿手改（改 `tools/report.mjs`）
+> 生成时间：2026-12-17T22:55:13.911Z　｜　自动生成，请勿手改（改 `tools/report.mjs`）
 
 ## 总量
 
 - 条目 **25**（local 25 / remote 0）
 - 已打标 25，未打标 0
 - 标签桶 26，词表外标签 0
-- 优化版 516 条：175.14 MB → 51.28 MB，**省 71%**
+- 优化版 524 条：176.14 MB → 52.21 MB，**省 70%**
 - sha256 重复 1 组：fx-03-paidan = fx-05-dup-of-paidan
 - 近似重复（dHash）3 组：fx-02-fengbo ≈ fx-09-qingzhu; fx-03-paidan ≈ fx-05-dup-of-paidan ≈ fx-10-wenzheng; lmy414-ai-girl-stickers/assets/ai-nya-favicon-transparent ≈ lmy414-ai-girl-stickers/assets/ai-nya-favicon_20260915_140054_1
-- 草稿里还没打标的：491
+- 草稿里还没打标的：499
 
 ## 最重的 5 张（优化后）
 
